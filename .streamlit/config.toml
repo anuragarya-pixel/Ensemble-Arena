@@ -1,0 +1,11 @@
+[theme]
+base = "light"
+primaryColor = "#5246db"
+secondaryBackgroundColor = "#f5f6fc"
+textColor = "#172338"
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
